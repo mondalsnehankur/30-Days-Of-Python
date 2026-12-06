@@ -1,0 +1,116 @@
+[
+    {
+        "name": "India",
+        "population": 1428627663,
+        "languages": [
+            {
+                "name": "Hindi"
+            },
+            {
+                "name": "English"
+            }
+        ]
+    },
+    {
+        "name": "China",
+        "population": 1410710000,
+        "languages": [
+            {
+                "name": "Chinese"
+            }
+        ]
+    },
+    {
+        "name": "United States",
+        "population": 334914895,
+        "languages": [
+            {
+                "name": "English"
+            }
+        ]
+    },
+    {
+        "name": "Indonesia",
+        "population": 277329163,
+        "languages": [
+            {
+                "name": "Indonesian"
+            }
+        ]
+    },
+    {
+        "name": "Pakistan",
+        "population": 241499431,
+        "languages": [
+            {
+                "name": "Urdu"
+            },
+            {
+                "name": "English"
+            }
+        ]
+    },
+    {
+        "name": "Brazil",
+        "population": 216422446,
+        "languages": [
+            {
+                "name": "Portuguese"
+            }
+        ]
+    },
+    {
+        "name": "Nigeria",
+        "population": 223804632,
+        "languages": [
+            {
+                "name": "English"
+            }
+        ]
+    },
+    {
+        "name": "Bangladesh",
+        "population": 169828911,
+        "languages": [
+            {
+                "name": "Bengali"
+            }
+        ]
+    },
+    {
+        "name": "Russia",
+        "population": 143826130,
+        "languages": [
+            {
+                "name": "Russian"
+            }
+        ]
+    },
+    {
+        "name": "Mexico",
+        "population": 128455567,
+        "languages": [
+            {
+                "name": "Spanish"
+            }
+        ]
+    },
+    {
+        "name": "Japan",
+        "population": 124516650,
+        "languages": [
+            {
+                "name": "Japanese"
+            }
+        ]
+    },
+    {
+        "name": "France",
+        "population": 68000000,
+        "languages": [
+            {
+                "name": "French"
+            }
+        ]
+    }
+]
